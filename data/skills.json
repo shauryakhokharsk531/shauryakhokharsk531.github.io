@@ -1,0 +1,80 @@
+{
+  "groups": [
+    {
+      "name": "3D Modeling & Assets",
+      "items": [
+        "Hard Surface Modeling",
+        "High-Poly & Low-Poly Modeling",
+        "Product Modeling",
+        "Modular Asset Creation",
+        "Retopology"
+      ]
+    },
+    {
+      "name": "Environment Art",
+      "items": [
+        "Level Blockout",
+        "Scene Assembly",
+        "Set Dressing",
+        "Modular Environment Design"
+      ]
+    },
+    {
+      "name": "Texturing & Materials",
+      "items": [
+        "PBR Texturing",
+        "UV Unwrapping",
+        "Texture Baking",
+        "Normal Mapping",
+        "Material Creation"
+      ]
+    },
+    {
+      "name": "Real-Time & Game Dev",
+      "items": [
+        "Unreal Engine 5",
+        "Unity",
+        "LOD Creation",
+        "Real-Time Lighting"
+      ]
+    },
+    {
+      "name": "Lighting & Rendering",
+      "items": [
+        "Photorealistic Rendering",
+        "CGI Product Visualization",
+        "Studio Lighting",
+        "Look Development"
+      ]
+    },
+    {
+      "name": "AR/VR & Interactive 3D",
+      "items": [
+        "Augmented Reality (AR)",
+        "Virtual Reality (VR)",
+        "Interactive 3D Visualization",
+        "Web-Ready 3D Assets",
+        "glTF"
+      ]
+    },
+    {
+      "name": "Software",
+      "items": [
+        "Autodesk Maya",
+        "Blender",
+        "SpeedTree",
+        "Substance 3D Painter",
+        "Substance 3D Designer",
+        "Adobe Photoshop"
+      ]
+    },
+    {
+      "name": "Professional Skills",
+      "items": [
+        "Visual Direction",
+        "Design Collaboration",
+        "Creative Problem-Solving"
+      ]
+    }
+  ]
+}

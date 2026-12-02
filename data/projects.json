@@ -1,0 +1,230 @@
+{
+  "projects": [
+    {
+      "name": "latlonfix",
+      "category": "Geospatial QA",
+      "description": "A Python tool that audits asset coordinates and proposes a repair only when exactly one correction lands inside the service territory.",
+      "highlights": [
+        "Flags invalid ranges, out-of-territory assets, low-precision and centroid geocodes",
+        "0 wrong repairs out of 576 proposed on a seeded synthetic registry of 20,000 assets"
+      ],
+      "technologies": [
+        "Python",
+        "GeoJSON",
+        "Computational geometry",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/latlonfix"
+      },
+      "image": "assets/images/projects/latlonfix.svg",
+      "hero": {
+        "src": "assets/images/projects/latlonfix-hero.jpg",
+        "alt": "latlonfix — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "bumpplan",
+      "category": "Constraint solving",
+      "description": "A Python CLI that finds the smallest set of version bumps clearing every fixable advisory in a pinned lockfile without breaking a declared constraint.",
+      "highlights": [
+        "Optimal under a stated lexicographic objective, tested against exhaustive search",
+        "Every plan re-checked by an independent verifier"
+      ],
+      "technologies": [
+        "Python",
+        "Branch and bound",
+        "Constraint propagation",
+        "OSV",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/bumpplan"
+      },
+      "image": "assets/images/projects/bumpplan.svg",
+      "hero": {
+        "src": "assets/images/projects/bumpplan-hero.jpg",
+        "alt": "bumpplan — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "chaincliff",
+      "category": "Simulation & modeling",
+      "description": "An X.509 certification path builder and RFC 5280 validator that predicts which clients break as a root certificate expires.",
+      "highlights": [
+        "Models backtracking and first-candidate path builders across five client profiles",
+        "Deterministic seeded test PKI that runs fully offline"
+      ],
+      "technologies": [
+        "Python",
+        "cryptography",
+        "X.509",
+        "TOML",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/chaincliff"
+      },
+      "image": "assets/images/projects/chaincliff.svg",
+      "hero": {
+        "src": "assets/images/projects/chaincliff-hero.jpg",
+        "alt": "chaincliff — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "chainkeep",
+      "category": "Planning & simulation",
+      "description": "A Python CLI that plans backup retention for full and incremental chains using grandfather-father-son rules.",
+      "highlights": [
+        "Demo catalog of 30 clinics and 11,991 sets: 503.0 TB before pruning, 142.7 TB after",
+        "Leaves-first delete plan so a kept incremental never loses its full backup"
+      ],
+      "technologies": [
+        "Python",
+        "YAML",
+        "Property-based testing",
+        "CLI",
+        "GitHub Actions"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/chainkeep"
+      },
+      "image": "assets/images/projects/chainkeep.svg",
+      "hero": {
+        "src": "assets/images/projects/chainkeep-hero.jpg",
+        "alt": "chainkeep — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "alarmbudget",
+      "category": "Data quality & statistics",
+      "description": "Builds data-quality checks for daily partner feeds and sizes each alert threshold from a weekly false-alarm budget.",
+      "highlights": [
+        "Covers 12 partners and 66 daily checks at a budget of one false page per week",
+        "Reports checks that cannot meet their level instead of silently loosening them"
+      ],
+      "technologies": [
+        "Python",
+        "DuckDB",
+        "Parquet",
+        "Conformal prediction",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/alarmbudget"
+      },
+      "image": "assets/images/projects/alarmbudget.svg",
+      "hero": {
+        "src": "assets/images/projects/alarmbudget-hero.jpg",
+        "alt": "alarmbudget — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "provenclean",
+      "category": "Data analysis",
+      "description": "Measures vulnerability-scan coverage on a network where IP addresses change hands, attributing each scan to the device that held the address.",
+      "highlights": [
+        "A host with zero findings counts as clean only when its scan authenticated",
+        "Per-IP interval index over DHCP leases to resolve overlapping and ambiguous scans"
+      ],
+      "technologies": [
+        "Python",
+        "CSV pipelines",
+        "Interval indexing",
+        "Markdown/JSON reports",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/provenclean"
+      },
+      "image": "assets/images/projects/provenclean.svg",
+      "hero": {
+        "src": "assets/images/projects/provenclean-hero.jpg",
+        "alt": "provenclean — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "manifestfix",
+      "category": "LLM validation",
+      "description": "Validates and repairs LLM extraction of freight manifests, using cross-field rules to catch output that is schema-valid but wrong.",
+      "highlights": [
+        "Nine cross-field rules, including ISO 6346 container check digits",
+        "Offline evaluation on 300 synthetic documents against ground truth"
+      ],
+      "technologies": [
+        "Python",
+        "pydantic",
+        "LLM APIs",
+        "JSON patching",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/manifestfix"
+      },
+      "image": "assets/images/projects/manifestfix.svg",
+      "hero": {
+        "src": "assets/images/projects/manifestfix-hero.jpg",
+        "alt": "manifestfix — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "burstgate",
+      "category": "Data pipeline",
+      "description": "Sends weekly store P&L Excel packs to managers only after every rendered file has been re-opened and verified.",
+      "highlights": [
+        "Scans every cell, hidden sheets, defined names and comments for out-of-scope store codes",
+        "Two-phase run: nothing is sent if any pack fails verification"
+      ],
+      "technologies": [
+        "Python",
+        "SQLite",
+        "Excel (openpyxl)",
+        "Jinja2",
+        "pytest"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/burstgate"
+      },
+      "image": "assets/images/projects/burstgate.svg",
+      "hero": {
+        "src": "assets/images/projects/burstgate-hero.jpg",
+        "alt": "burstgate — Concept render",
+        "caption": "Concept render"
+      }
+    },
+    {
+      "name": "sigmalint",
+      "category": "Developer tools",
+      "description": "A fast, offline linter and validator for Sigma detection rules that catches silently broken YAML.",
+      "highlights": [
+        "Understands the Sigma condition grammar, including quantifiers and aggregation tails",
+        "Exits 1 on any error-level finding, so it works as a CI gate"
+      ],
+      "technologies": [
+        "Python",
+        "Pydantic",
+        "YAML",
+        "uv",
+        "mypy",
+        "ruff"
+      ],
+      "links": {
+        "source": "https://github.com/shauryakhokharsk531/sigmalint"
+      },
+      "image": "assets/images/projects/sigmalint.svg",
+      "hero": {
+        "src": "assets/images/projects/sigmalint-hero.jpg",
+        "alt": "sigmalint — Concept render",
+        "caption": "Concept render"
+      }
+    }
+  ]
+}

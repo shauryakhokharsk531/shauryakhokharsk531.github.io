@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-01 latlonfix: geocode QA pipeline schematic</title>
+<desc>Asset rows pass range, null-island, precision and centroid checks, then a territory test. Failures go through nine invertible repair hypotheses and a uniqueness gate that outputs proposed, ambiguous or unresolved.</desc>
+<defs>
+<style>.t{font-family:'IBM Plex Mono','SFMono-Regular',Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#ffffff}.h{font-size:10px}.s{fill-opacity:.7}.v{font-size:11px}.k{fill:#FF6B6B}</style>
+<pattern id="m" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern>
+<pattern id="M" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.09"/></pattern>
+<marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#ffffff" fill-opacity="0.7"/></marker>
+<marker id="r" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#FF6B6B"/></marker>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#0a0e27"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#m)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#M)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#ffffff" stroke-opacity="0.4"/>
+<text x="28" y="32" class="t h">PN-01 · LATLONFIX · GEOCODE QA FOR ASSET REGISTRIES</text>
+
+<g fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1">
+<line x1="136" y1="104" x2="176" y2="104" marker-end="url(#a)"/>
+<line x1="312" y1="104" x2="356" y2="104" marker-end="url(#a)"/>
+<line x1="492" y1="104" x2="516" y2="104" marker-end="url(#a)"/>
+<line x1="84" y1="264" x2="404" y2="264"/>
+</g>
+<g fill="none" stroke="#FF6B6B" stroke-width="1">
+<line x1="424" y1="136" x2="424" y2="184" marker-end="url(#r)"/>
+<line x1="356" y1="216" x2="312" y2="216" marker-end="url(#r)"/>
+<line x1="244" y1="248" x2="244" y2="264"/>
+<line x1="84" y1="264" x2="84" y2="280" marker-end="url(#r)"/>
+</g>
+<g fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1">
+<line x1="244" y1="264" x2="244" y2="280" marker-end="url(#a)"/>
+<line x1="404" y1="264" x2="404" y2="280" marker-end="url(#a)"/>
+</g>
+<text x="430" y="164" class="t k">FAIL</text>
+
+<g fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6">
+<rect x="16" y="72" width="120" height="64"/>
+<rect x="176" y="72" width="136" height="64"/>
+<rect x="356" y="72" width="136" height="64"/>
+<rect x="516" y="72" width="108" height="64" stroke-opacity="0.4"/>
+<rect x="356" y="184" width="136" height="64"/>
+<rect x="176" y="184" width="136" height="64"/>
+<rect x="16" y="280" width="136" height="64" stroke="#FF6B6B" stroke-opacity="1"/>
+<rect x="176" y="280" width="136" height="64"/>
+<rect x="336" y="280" width="136" height="64"/>
+<rect x="516" y="184" width="108" height="48"/>
+<rect x="516" y="240" width="108" height="48"/>
+<rect x="516" y="296" width="108" height="48"/>
+</g>
+
+<text x="26" y="89" class="t h">ASSET ROWS</text>
+<text x="26" y="103" class="t s">id · type</text>
+<text x="26" y="115" class="t s">territory</text>
+<text x="26" y="127" class="t s">lat / lon text</text>
+
+<text x="186" y="89" class="t h">CHECKS</text>
+<text x="186" y="103" class="t s">range, null island,</text>
+<text x="186" y="115" class="t s">precision, centroid</text>
+
+<text x="366" y="89" class="t h">TERRITORY TEST</text>
+<text x="366" y="103" class="t s">inside polygon?</text>
+
+<text x="526" y="89" class="t h">PASS</text>
+<text x="526" y="103" class="t s">no repair</text>
+<text x="526" y="115" class="t s">attempted</text>
+
+<text x="366" y="201" class="t h">9 HYPOTHESES</text>
+<text x="366" y="215" class="t s">swap, sign, decimal</text>
+<text x="366" y="227" class="t s">exact inverses</text>
+
+<text x="186" y="201" class="t h">UNIQUENESS GATE</text>
+<text x="186" y="215" class="t s">one distinct point?</text>
+
+<text x="26" y="297" class="t h k">PROPOSED</text>
+<text x="26" y="311" class="t s">one in territory</text>
+
+<text x="186" y="297" class="t h">AMBIGUOUS</text>
+<text x="186" y="311" class="t s">two or more</text>
+
+<text x="346" y="297" class="t h">UNRESOLVED</text>
+<text x="346" y="311" class="t s">none in territory</text>
+
+<text x="526" y="203" class="t v">20,000</text>
+<text x="526" y="219" class="t s">ASSETS</text>
+<text x="526" y="259" class="t v k">576</text>
+<text x="526" y="275" class="t s">PROPOSED</text>
+<text x="526" y="315" class="t v">0</text>
+<text x="526" y="331" class="t s">WRONG REPAIRS</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-04 chainkeep retention planner schematic</title>
+<desc>Blueprint diagram: catalog and YAML policy feed chain validation, bucket selection, dependency closure, a leaves-first delete plan, coverage, simulation and apply, with 11,991 sets and 503.0 TB to 142.7 TB.</desc>
+<defs>
+<style>
+.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em;fill:#ffffff;font-size:10px;text-anchor:middle}
+.s{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em;fill:#ffffff;fill-opacity:0.7;font-size:9px;text-anchor:middle}
+.h{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em;fill:#ffffff;font-size:10px}
+.a{fill:#FF6B6B}
+.b{fill:#0a0e27;stroke:#ffffff;stroke-opacity:0.6;stroke-width:1}
+.r{fill:none;stroke:#FF6B6B;stroke-width:1}
+.w{fill:none;stroke:#ffffff;stroke-opacity:0.6;stroke-width:1}
+.k{fill:none;stroke:#FF6B6B;stroke-width:1}
+</style>
+<pattern id="g16" width="16" height="16" patternUnits="userSpaceOnUse">
+<path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+</pattern>
+<pattern id="g80" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+</pattern>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#ffffff" fill-opacity="0.7"/>
+</marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M0 0L10 5L0 10z" fill="#FF6B6B"/>
+</marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#0a0e27"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g16)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#g80)"/>
+
+<rect x="16" y="16" width="608" height="26" class="w"/>
+<text x="28" y="33" class="h">PN-04 · CHAINKEEP · RETENTION PLANNER FOR BACKUP CHAINS</text>
+
+<line x1="144" y1="102" x2="183" y2="102" class="w" marker-end="url(#ah)"/>
+<line x1="304" y1="102" x2="343" y2="102" class="w" marker-end="url(#ah)"/>
+<line x1="464" y1="102" x2="503" y2="102" class="w" marker-end="url(#ah)"/>
+<line x1="404" y1="180" x2="404" y2="129" class="w" marker-end="url(#ah)"/>
+<line x1="244" y1="128" x2="244" y2="179" class="w" marker-end="url(#ah)"/>
+<line x1="344" y1="206" x2="305" y2="206" class="w" marker-end="url(#ah)"/>
+<line x1="404" y1="232" x2="404" y2="283" class="w" marker-end="url(#ah)"/>
+<line x1="564" y1="128" x2="564" y2="179" class="k" marker-end="url(#ar)"/>
+<line x1="564" y1="232" x2="564" y2="283" class="k" marker-end="url(#ar)"/>
+
+<rect x="24" y="76" width="120" height="52" class="b"/>
+<text x="84" y="98" class="t">CATALOG</text>
+<text x="84" y="114" class="s">JSON · CSV</text>
+
+<rect x="184" y="76" width="120" height="52" class="b"/>
+<text x="244" y="98" class="t">VALIDATE CHAINS</text>
+<text x="244" y="114" class="s">PARENTS · CYCLES</text>
+
+<rect x="344" y="76" width="120" height="52" class="b"/>
+<text x="404" y="98" class="t">SELECT BY BUCKET</text>
+<text x="404" y="114" class="s">PER RULE · NEWEST</text>
+
+<rect x="504" y="76" width="120" height="52" class="b"/>
+<text x="564" y="98" class="t">DEP. CLOSURE</text>
+<text x="564" y="114" class="s">ADD BASE SETS</text>
+
+<rect x="344" y="180" width="120" height="52" class="b"/>
+<text x="404" y="202" class="t">YAML POLICY</text>
+<text x="404" y="218" class="s">KEEP N · HOLD TAGS</text>
+
+<rect x="184" y="180" width="120" height="52" class="b"/>
+<text x="244" y="202" class="t">COVERAGE</text>
+<text x="244" y="218" class="s">UNMET RULES</text>
+
+<rect x="504" y="180" width="120" height="52" class="b" stroke="#FF6B6B"/>
+<text x="564" y="202" class="t">DELETE PLAN</text>
+<text x="564" y="218" class="s">LEAVES FIRST</text>
+
+<rect x="344" y="284" width="120" height="52" class="b"/>
+<text x="404" y="306" class="t">SIMULATE</text>
+<text x="404" y="322" class="s">TWO POLICIES</text>
+
+<rect x="504" y="284" width="120" height="52" class="b" stroke="#FF6B6B"/>
+<text x="564" y="306" class="t">APPLY TO STORE</text>
+<text x="564" y="322" class="t a">142.7 TB AFTER</text>
+
+<rect x="24" y="284" width="120" height="52" class="r" stroke-dasharray="3 2"/>
+<text x="84" y="306" class="t">11,991</text>
+<text x="84" y="322" class="s">SETS CATALOGED</text>
+
+<rect x="184" y="284" width="120" height="52" class="r" stroke-dasharray="3 2"/>
+<text x="244" y="306" class="t a">503.0 TB</text>
+<text x="244" y="322" class="s">BEFORE PRUNE</text>
+</svg>

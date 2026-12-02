@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-08 burstgate schematic</title>
+<desc>Weekly P&amp;L pack pipeline: inputs are validated and entitled, packs are rendered, a gate re-opens every file, and clean packs go through a ledger to exactly-once transport.</desc>
+<defs>
+<style>.t{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";font-size:10px;letter-spacing:0.06em;fill:#ffffff}.s{font-size:9px;fill-opacity:0.7}.k{fill:#FF6B6B}.n{font-size:24px}</style>
+<pattern id="mn" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<pattern id="mj" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/></pattern>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffffff" fill-opacity="0.7"/></marker>
+<marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#FF6B6B"/></marker>
+</defs>
+
+<rect x="0" y="0" width="640" height="360" fill="#0a0e27"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#mn)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#mj)"/>
+
+<rect x="0" y="0" width="640" height="28" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1"/>
+<text x="16" y="18" class="t">PN-08 · BURSTGATE · WEEKLY P&amp;L PACK GATE</text>
+
+<!-- inputs -->
+<rect x="24" y="48" width="136" height="32" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="32" y="61" class="t">P&amp;L FACTS CSV</text>
+<text x="32" y="73" class="t s">NO DUPLICATE ROWS</text>
+
+<rect x="24" y="120" width="136" height="32" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="32" y="133" class="t">STORE MASTER</text>
+<text x="32" y="145" class="t s">REGION · DATES</text>
+
+<rect x="24" y="184" width="136" height="36" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="32" y="200" class="t">ROSTER</text>
+<text x="32" y="212" class="t s">STORE·REGION·ALL</text>
+
+<!-- processing -->
+<rect x="176" y="120" width="136" height="32" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="184" y="133" class="t">VALIDATE</text>
+<text x="184" y="145" class="t s">REJECT BAD ROWS</text>
+
+<rect x="176" y="184" width="136" height="36" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="184" y="200" class="t">ENTITLE</text>
+<text x="184" y="212" class="t s">AS OF WEEK END</text>
+
+<rect x="328" y="112" width="136" height="56" fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+<text x="336" y="128" class="t">RENDER PACKS</text>
+<text x="336" y="142" class="t s">TEMPLATE + SUM</text>
+<text x="336" y="154" class="t s">HTML EMAIL</text>
+
+<rect x="480" y="112" width="136" height="56" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+<text x="488" y="128" class="t k">GATE</text>
+<text x="488" y="142" class="t s">RE-OPEN EVERY FILE</text>
+<text x="488" y="154" class="t s">SCAN · TIE TOTALS</text>
+
+<rect x="480" y="44" width="136" height="30" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="488" y="63" class="t k">ABORT · NO SEND</text>
+
+<rect x="480" y="200" width="136" height="36" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+<text x="488" y="216" class="t">LEDGER</text>
+<text x="488" y="228" class="t s">VERIFIED → SENT</text>
+
+<rect x="328" y="200" width="136" height="36" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+<text x="336" y="216" class="t">TRANSPORT</text>
+<text x="336" y="228" class="t s">EXACTLY ONCE</text>
+
+<!-- flows -->
+<polyline points="160,64 168,64 168,126 176,126" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" marker-end="url(#a)"/>
+<line x1="160" y1="136" x2="176" y2="136" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" marker-end="url(#a)"/>
+<line x1="160" y1="202" x2="176" y2="202" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" marker-end="url(#a)"/>
+<line x1="312" y1="136" x2="328" y2="136" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" marker-end="url(#a)"/>
+<polyline points="312,202 336,202 336,168" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" marker-end="url(#a)"/>
+<line x1="464" y1="140" x2="480" y2="140" stroke="#FF6B6B" stroke-width="1" marker-end="url(#r)"/>
+<line x1="548" y1="112" x2="548" y2="74" stroke="#FF6B6B" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#r)"/>
+<text x="556" y="96" class="t s k">ANY LEAK</text>
+<line x1="548" y1="168" x2="548" y2="200" stroke="#FF6B6B" stroke-width="1" marker-end="url(#r)"/>
+<text x="556" y="188" class="t s k">ALL CLEAN</text>
+<line x1="480" y1="218" x2="464" y2="218" stroke="#FF6B6B" stroke-width="1" marker-end="url(#r)"/>
+
+<!-- readouts -->
+<rect x="24" y="260" width="136" height="40" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+<text x="32" y="288" class="t n k">120</text>
+<text x="92" y="288" class="t s">STORES</text>
+
+<rect x="176" y="260" width="136" height="40" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+<text x="184" y="288" class="t n k">9</text>
+<text x="210" y="288" class="t s">REGIONS</text>
+
+<text x="328" y="274" class="t s">PHASE 1 · RENDER + VERIFY</text>
+<text x="328" y="290" class="t s">PHASE 2 · SEND EACH ONCE</text>
+</svg>

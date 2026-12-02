@@ -1,0 +1,46 @@
+{
+  "roles": [
+    {
+      "company": "Stanley Black & Decker",
+      "logo": "assets/images/logos/stanley-black-decker.svg",
+      "title": "3D Artist & 3D Generalist",
+      "start": "Jan 2026",
+      "end": "Present",
+      "highlights": [
+        "Created photorealistic 3D product models and CGI renders for hardware and consumer catalogs in Blender and Autodesk Maya, reducing visual production costs by 40%.",
+        "Built PBR materials, UV layouts and node-based shaders in Substance 3D Painter and Photoshop to recreate metal finishes, wood grain, glass and surface detail.",
+        "Produced product animations, promotional visuals and lifestyle renders in Blender and After Effects, supporting ad campaigns and increasing click-through rates by 24%.",
+        "Standardized lighting setups and rendering workflows, increasing photorealistic asset output from 5 to 20 SKUs per week while keeping visuals consistent."
+      ],
+      "technologies": [
+        "Blender",
+        "Autodesk Maya",
+        "Substance 3D Painter",
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Adobe After Effects"
+      ]
+    },
+    {
+      "company": "Cybage Software",
+      "logo": "assets/images/logos/cybage-software.svg",
+      "title": "3D Artist & Graphics Designer",
+      "start": "Jan 2022",
+      "end": "Aug 2024",
+      "highlights": [
+        "Constructed modular 3D environments, architectural elements and interactive scene assets with Maya, Blender and SpeedTree for immersive, real-time use.",
+        "Engineered game-ready assets through low-poly modeling, retopology, UV unwrapping, texture baking and LOD generation for Unreal Engine 5 and Unity.",
+        "Configured real-time materials, environmental lighting and scene optimization in Unreal Engine 5 and Unity, maintaining 60 FPS performance targets for interactive demonstrations.",
+        "Developed AR/VR visual assets, environment models and interactive 3D elements using PBR texturing and real-time rendering techniques."
+      ],
+      "technologies": [
+        "Autodesk Maya",
+        "Blender",
+        "SpeedTree",
+        "Unreal Engine 5",
+        "Unity",
+        "Adobe After Effects"
+      ]
+    }
+  ]
+}

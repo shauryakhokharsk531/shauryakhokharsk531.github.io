@@ -1,0 +1,50 @@
+{
+  "name": "Shaurya Khokhar",
+  "title": "3D Artist | Environment Art | PBR Texturing | Real-Time Assets",
+  "summary": "3D Artist with 3+ years of experience creating 3D models, digital environments and optimized game-ready assets in Unreal Engine 5, Unity, Autodesk Maya, Blender and Substance 3D.",
+  "location": "Savannah, GA",
+  "photo": {
+    "src": "assets/images/shaurya-khokhar.jpg",
+    "alt": "Portrait of Shaurya Khokhar"
+  },
+  "readouts": [
+    {
+      "value": "3+ yrs",
+      "label": "of professional 3D art experience"
+    },
+    {
+      "value": "40%",
+      "label": "lower visual production costs"
+    },
+    {
+      "value": "5 to 20",
+      "label": "SKUs per week after standardizing renders"
+    },
+    {
+      "value": "60 FPS",
+      "label": "performance target on interactive demos"
+    }
+  ],
+  "ctas": [
+    {
+      "label": "View projects",
+      "href": "#projects",
+      "kind": "primary"
+    },
+    {
+      "label": "Résumé",
+      "href": "assets/files/shaurya-khokhar-resume.pdf",
+      "kind": "resume"
+    },
+    {
+      "label": "Get in touch",
+      "href": "#contact",
+      "kind": "secondary"
+    }
+  ],
+  "social": {
+    "github": "https://github.com/shauryakhokharsk531",
+    "email": "shauryakhokhar.sk531@gmail.com",
+    "phone": "912 210-7403"
+  }
+}

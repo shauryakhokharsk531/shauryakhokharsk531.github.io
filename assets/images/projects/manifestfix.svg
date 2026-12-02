@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-07 manifestfix repair loop schematic</title>
+<desc>Blueprint of the manifestfix pipeline: manifest text to model extraction, lenient JSON parse, normalize, schema validation and cross-field rules. Violations go through a targeted repair prompt, a JSON patch and a frozen-field merge that loops back, and documents failing after 2 rounds go to the review queue.</desc>
+<defs>
+<style>.l{fill:none;stroke:#fff;stroke-opacity:.6;stroke-width:1}.a{stroke:#FF6B6B;stroke-opacity:1}.t{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:9px;letter-spacing:.06em;fill:#fff;text-anchor:middle}.s{fill-opacity:.7}.n{font-family:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;font-size:16px;letter-spacing:.06em}.k{fill:#FF6B6B}</style>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#fff" stroke-opacity=".09"/></pattern>
+<marker id="ar" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#fff" fill-opacity=".7"/></marker>
+<marker id="ak" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><polygon points="0,0 6,3 0,6" fill="#FF6B6B"/></marker>
+</defs>
+<rect width="640" height="360" fill="#0a0e27"/>
+<rect width="640" height="360" fill="url(#minor)"/>
+<rect width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="24" class="l"/>
+<text x="26" y="32" class="t" style="text-anchor:start;font-size:10px">PN-07 · MANIFESTFIX · LLM FREIGHT MANIFEST REPAIR LOOP</text>
+
+<rect x="16" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="60" y="88" class="t">MANIFEST</text><text x="60" y="100" class="t s">TEXT</text>
+<rect x="120" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="164" y="88" class="t">MODEL</text><text x="164" y="100" class="t s">EXTRACTION</text>
+<rect x="224" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="268" y="88" class="t">LENIENT</text><text x="268" y="100" class="t s">JSON PARSE</text>
+<rect x="328" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="372" y="88" class="t">NORMALIZE</text><text x="372" y="100" class="t s">LB TO KG</text>
+<rect x="432" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="476" y="88" class="t">SCHEMA</text><text x="476" y="100" class="t s">PYDANTIC</text>
+<rect x="536" y="70" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="580" y="88" class="t">CROSS-FIELD</text><text x="580" y="100" class="t s">RULES</text>
+
+<line x1="106" y1="92" x2="118" y2="92" class="l" marker-end="url(#ar)"/>
+<line x1="210" y1="92" x2="222" y2="92" class="l" marker-end="url(#ar)"/>
+<line x1="314" y1="92" x2="326" y2="92" class="l" marker-end="url(#ar)"/>
+<line x1="418" y1="92" x2="430" y2="92" class="l" marker-end="url(#ar)"/>
+<line x1="522" y1="92" x2="534" y2="92" class="l" marker-end="url(#ar)"/>
+
+<line x1="476" y1="114" x2="476" y2="168" class="l" marker-end="url(#ar)"/>
+<path d="M560 114V190H504" class="l a" marker-end="url(#ak)"/>
+<text x="556" y="150" class="t k" style="text-anchor:end">VIOLATIONS</text>
+<path d="M600 114V252" class="l" marker-end="url(#ar)"/>
+
+<rect x="400" y="168" width="104" height="44" class="l a" fill="#0a0e27"/>
+<text x="452" y="186" class="t">REPAIR</text><text x="452" y="198" class="t s">PROMPT</text>
+<rect x="536" y="252" width="88" height="44" class="l" fill="#0a0e27"/>
+<text x="580" y="270" class="t">ACCEPTED</text><text x="580" y="282" class="t s">NO VIOLATIONS</text>
+
+<path d="M452 212V252" class="l a" marker-end="url(#ak)"/>
+<rect x="400" y="252" width="104" height="44" class="l a" fill="#0a0e27"/>
+<text x="452" y="270" class="t">JSON PATCH</text><text x="452" y="282" class="t s">FAILED PATHS</text>
+
+<path d="M400 274H360" class="l a" marker-end="url(#ak)"/>
+<rect x="256" y="252" width="104" height="44" class="l a" fill="#0a0e27"/>
+<text x="308" y="270" class="t">FROZEN-FIELD</text><text x="308" y="282" class="t s">MERGE</text>
+
+<path d="M340 252V114" class="l a" marker-end="url(#ak)"/>
+<text x="346" y="190" class="t k" style="text-anchor:start">RETRY</text>
+
+<path d="M256 274H224" class="l" marker-end="url(#ar)"/>
+<rect x="120" y="252" width="104" height="44" class="l" fill="#0a0e27"/>
+<text x="164" y="270" class="t">REVIEW QUEUE</text><text x="164" y="282" class="t s">AFTER 2 ROUNDS</text>
+
+<rect x="16" y="160" width="92" height="40" class="l" fill="#0a0e27"/>
+<text x="24" y="174" class="t s" style="text-anchor:start">RULES</text>
+<text x="24" y="192" class="n k">9</text>
+<rect x="16" y="208" width="92" height="40" class="l" fill="#0a0e27"/>
+<text x="24" y="222" class="t s" style="text-anchor:start">DOCUMENTS</text>
+<text x="24" y="240" class="n k">300</text>
+<rect x="16" y="256" width="92" height="40" class="l" fill="#0a0e27"/>
+<text x="24" y="270" class="t s" style="text-anchor:start">REPAIR ROUNDS</text>
+<text x="24" y="288" class="n k">2</text>
+
+<line x1="16" y1="312" x2="624" y2="312" stroke="#fff" stroke-opacity=".3" stroke-width="1"/>
+<text x="16" y="330" class="t s" style="text-anchor:start">SILENT ERRORS COUNTED AGAINST GROUND TRUTH · OFFLINE EVAL</text>
+</svg>

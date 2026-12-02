@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "institution": "Savannah College of Art and Design",
+      "degree": "Master of Arts",
+      "field": "Interactive Design and Game Development",
+      "start": "Sep 2024",
+      "end": "Expected May 2026",
+      "location": "Savannah, GA"
+    },
+    {
+      "institution": "University of Petroleum and Energy Studies",
+      "degree": "Bachelor of Technology",
+      "field": "Computer Science – Specialization in Graphics and Gaming",
+      "start": "Aug 2019",
+      "end": "May 2023",
+      "location": "Dehradun, India"
+    }
+  ]
+}

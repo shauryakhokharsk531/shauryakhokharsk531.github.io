@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<title>PN-05 alarmbudget schematic</title>
+<desc>Partner files pass through DuckDB partition metrics, weekday-adjusted MAD residuals and pooled split-conformal thresholds sized by a weekly false-alarm budget. Deterministic rules join them in daily alerts, followed by a backtest on injected faults.</desc>
+<defs>
+<pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/></pattern>
+<pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/></pattern>
+<marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#ffffff" fill-opacity="0.7"/></marker>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#FF6B6B"/></marker>
+<style>text{font-family:"IBM Plex Mono, SFMono-Regular, Consolas, monospace";letter-spacing:0.06em}</style>
+</defs>
+<rect x="0" y="0" width="640" height="360" fill="#0a0e27"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#minor)"/>
+<rect x="0" y="0" width="640" height="360" fill="url(#major)"/>
+
+<rect x="16" y="16" width="608" height="24" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="28" y="32" font-size="10" fill="#ffffff">PN-05 · ALARMBUDGET · WEEKLY FALSE-ALARM BUDGET TO DAILY CHECKS</text>
+
+<g stroke="#ffffff" stroke-opacity="0.6" stroke-width="1" fill="#0a0e27">
+<rect x="16" y="64" width="112" height="48"/>
+<rect x="168" y="64" width="128" height="48"/>
+<rect x="336" y="64" width="128" height="48"/>
+<rect x="504" y="64" width="120" height="48"/>
+<rect x="168" y="144" width="128" height="44"/>
+<rect x="504" y="144" width="120" height="44"/>
+<rect x="336" y="236" width="128" height="44"/>
+<rect x="16" y="236" width="112" height="44"/>
+</g>
+<rect x="16" y="308" width="192" height="32" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1"/>
+<rect x="224" y="308" width="192" height="32" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1"/>
+<rect x="432" y="308" width="192" height="32" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1"/>
+
+<g font-size="10" fill="#ffffff" text-anchor="middle">
+<text x="72" y="84">PARTNER FILES</text>
+<text x="72" y="100" font-size="9" fill-opacity="0.7">12 DAILY FEEDS</text>
+<text x="232" y="84">DUCKDB METRICS</text>
+<text x="232" y="100" font-size="9" fill-opacity="0.7">PARTITION SQL</text>
+<text x="400" y="84">RESIDUALS</text>
+<text x="400" y="100" font-size="9" fill-opacity="0.7">WEEKDAY · MAD</text>
+<text x="564" y="84">WEEKLY BUDGET</text>
+<text x="564" y="100" font-size="9" fill-opacity="0.7">B PER WEEK</text>
+<text x="564" y="164">CONFORMAL</text>
+<text x="564" y="180" font-size="9" fill-opacity="0.7">ALPHA = B/7/N</text>
+<text x="232" y="164">DETERMINISTIC</text>
+<text x="232" y="180" font-size="9" fill-opacity="0.7">STALE, SCHEMA</text>
+<text x="400" y="260">DAILY ALERTS</text>
+<text x="72" y="254">BACKTEST</text>
+<text x="72" y="268" font-size="9" fill-opacity="0.7">INJECTED FAULTS</text>
+</g>
+
+<g stroke="#ffffff" stroke-opacity="0.7" stroke-width="1" fill="none" marker-end="url(#ah)">
+<line x1="128" y1="88" x2="168" y2="88"/>
+<line x1="296" y1="88" x2="336" y2="88"/>
+<line x1="232" y1="112" x2="232" y2="144"/>
+<line x1="564" y1="112" x2="564" y2="144"/>
+<polyline points="296,166 368,166 368,236"/>
+<line x1="336" y1="258" x2="128" y2="258"/>
+</g>
+<g stroke="#FF6B6B" stroke-width="1" fill="none" marker-end="url(#ar)">
+<polyline points="400,112 400,166 504,166"/>
+<polyline points="564,188 564,258 464,258"/>
+</g>
+
+<g font-size="10" fill="#ffffff">
+<rect x="0" y="0" width="0" height="0"/>
+</g>
+
+<g font-size="10" fill="#ffffff" text-anchor="middle">
+<text x="112" y="328"><tspan fill="#FF6B6B">12</tspan> PARTNERS</text>
+<text x="320" y="328"><tspan fill="#FF6B6B">66</tspan> DAILY CHECKS</text>
+<text x="528" y="328">B = <tspan fill="#FF6B6B">1</tspan> FALSE PAGE / WEEK</text>
+</g>
+</svg>

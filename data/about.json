@@ -1,0 +1,27 @@
+{
+  "paragraphs": [
+    "I am a 3D artist focused on environment art, hard-surface modeling and PBR texturing, building assets that hold up in real-time engines as well as in photorealistic renders."
+  ],
+  "highlights": [
+    {
+      "label": "Discipline",
+      "value": "3D Art & Environment Art"
+    },
+    {
+      "label": "Current role",
+      "value": "3D Artist at Stanley Black & Decker"
+    },
+    {
+      "label": "Engines",
+      "value": "Unreal Engine 5, Unity"
+    },
+    {
+      "label": "Core tools",
+      "value": "Maya, Blender, Substance 3D"
+    },
+    {
+      "label": "Degree",
+      "value": "MA Interactive Design & Game Dev (in progress)"
+    }
+  ]
+}

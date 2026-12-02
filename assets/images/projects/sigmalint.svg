@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="'IBM Plex Mono', SFMono-Regular, Consolas, monospace">
+  <title>PN-09 sigmalint pipeline</title>
+  <desc>Schematic of sigmalint: Sigma YAML rule files pass through a parser, structural checks and a condition analyzer, producing findings reported to console or JSON with a CI exit code. Readout: 26 tests.</desc>
+  <defs>
+    <pattern id="mn" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="mj" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#ffffff" fill-opacity="0.8"/>
+    </marker>
+    <marker id="ak" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L6,3 L0,6 z" fill="#FF6B6B"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="360" fill="#0a0e27"/>
+  <rect x="0" y="0" width="640" height="360" fill="url(#mn)"/>
+  <rect x="0" y="0" width="640" height="360" fill="url(#mj)"/>
+
+  <!-- title strip -->
+  <rect x="16" y="16" width="608" height="24" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="28" y="32" font-size="10" letter-spacing="0.6" fill="#ffffff">PN-09 · SIGMALINT · SIGMA RULE LINTER</text>
+
+  <!-- row 1: key path -->
+  <g fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1">
+    <rect x="16" y="110" width="120" height="60"/>
+    <rect x="176" y="110" width="120" height="60"/>
+    <rect x="336" y="110" width="120" height="60"/>
+    <rect x="496" y="110" width="120" height="60" stroke="#FF6B6B" stroke-opacity="0.8"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" font-size="10" letter-spacing="0.6">
+    <text x="76" y="136">RULE FILES</text>
+    <text x="236" y="136">PARSER</text>
+    <text x="396" y="136">STRUCTURE</text>
+    <text x="556" y="136">COND. ANALYZER</text>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" fill-opacity="0.7" font-size="9" letter-spacing="0.6">
+    <text x="76" y="154">sigma *.yml</text>
+    <text x="236" y="154">SIG000 SIG010</text>
+    <text x="396" y="154">SIG001 SIG013</text>
+    <text x="556" y="154">SIG007 SIG019</text>
+  </g>
+  <g stroke="#FF6B6B" stroke-width="1" marker-end="url(#ak)">
+    <line x1="136" y1="140" x2="176" y2="140"/>
+    <line x1="296" y1="140" x2="336" y2="140"/>
+    <line x1="456" y1="140" x2="496" y2="140"/>
+  </g>
+
+  <!-- down arrow to findings -->
+  <line x1="556" y1="170" x2="556" y2="230" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)"/>
+
+  <!-- row 2 -->
+  <g fill="#0a0e27" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1">
+    <rect x="56" y="230" width="200" height="60"/>
+    <rect x="296" y="230" width="160" height="60"/>
+    <rect x="496" y="230" width="120" height="60"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" font-size="10" letter-spacing="0.6">
+    <text x="156" y="256">CI GATE</text>
+    <text x="376" y="256">REPORTER</text>
+    <text x="556" y="256">FINDINGS</text>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" fill-opacity="0.7" font-size="9" letter-spacing="0.6">
+    <text x="156" y="274">ERROR → NONZERO EXIT</text>
+    <text x="376" y="274">CONSOLE · --json</text>
+    <text x="556" y="274">ERR · WARN</text>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.7" stroke-width="1" marker-end="url(#ah)">
+    <line x1="496" y1="260" x2="456" y2="260"/>
+    <line x1="296" y1="260" x2="256" y2="260"/>
+  </g>
+
+  <!-- readout -->
+  <rect x="496" y="300" width="120" height="30" fill="#0a0e27" stroke="#FF6B6B" stroke-width="1"/>
+  <text x="556" y="319" text-anchor="middle" font-size="14" fill="#FF6B6B" letter-spacing="0.6">26 TESTS</text>
+
+  <!-- caption -->
+  <text x="16" y="336" font-size="9" letter-spacing="0.6" fill="#ffffff" fill-opacity="0.7">DEFENSIVE · OFFLINE · READ-ONLY</text>
+</svg>
